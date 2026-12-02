@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
-  "version": "5.4.17",
-  "package": "mangosteen-obsidian-plugins-5.4.17.zip",
-  "sha256": "6c3a3827fc8ca3fb9d29cada598320a37a7c4900caab29521c0da286217ee743",
+  "version": "5.4.18",
+  "package": "mangosteen-obsidian-plugins-5.4.18.zip",
+  "sha256": "7ea5a2eff1dbec06b306bb908470b54dc5578abdc3d9e55ed4d7223242065a2a",
   "claudianVersion": "2.4.0",
   "notes": [
-    "全面支持中英双语一键切换（右上角/左上角 中文 | EN 胶囊按钮）",
-    "应用内秒级无感热更新 + 更新器防误关自愈，免重启弹窗直达新功能",
-    "生图升级：原生支持 Gemini/Banana 与 GPT Image 2.5/2.6（含 GIF/SVG 动图）",
-    "视频升级：支持首尾帧、参考音频、数字人唇形同步与 AI 音乐生成",
-    "修复登录注册密码错误精准提示（注：Win 5.4.15 首次若未自动关窗请手动退出一次完成升级）"
+    "新增声音克隆与语音合成工作台（speech-2.8-hd/turbo 克隆与 TTS，一键合成数字人驱动配音）",
+    "数字人工作台补齐模型与渠道分组选择器（digitalHuman · 数字人）",
+    "精准对齐模型广场真实可用目录，移除未开通的占位音乐模型",
+    "全面支持中英双语切换、应用内秒级无感热更新与防误关自愈",
+    "生图支持 Gemini 原生接口与 GPT Image 2.5/2.6（含 GIF/SVG），登录报错精准高亮提示"
   ],
   "components": {
-    "mangosteen-media-core": "5.4.17",
+    "mangosteen-media-core": "5.4.18",
     "mangosteen-image": "5.4.17",
-    "mangosteen-video": "5.4.17",
+    "mangosteen-video": "5.4.18",
     "mangosteen-workbench": "5.4.8",
-    "mangosteen-updater": "5.4.17"
+    "mangosteen-updater": "5.4.18"
   }
 }
