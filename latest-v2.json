@@ -1,21 +1,21 @@
 {
   "schemaVersion": 2,
-  "version": "5.4.16",
-  "package": "mangosteen-obsidian-plugins-5.4.16.zip",
-  "sha256": "7f4b827353996329200c833cf37f10810b86f7fcd21d6eb8fb0061eda47ca2c2",
+  "version": "5.4.17",
+  "package": "mangosteen-obsidian-plugins-5.4.17.zip",
+  "sha256": "6c3a3827fc8ca3fb9d29cada598320a37a7c4900caab29521c0da286217ee743",
   "claudianVersion": "2.4.0",
   "notes": [
-    "修复 Windows 自定义安装路径无法重新启动 Obsidian",
-    "Windows 更新器使用当前正在运行的 Obsidian 可执行文件路径",
-    "继承 Mac 5.4.15 重启修复，并移除 Python 3 依赖",
-    "Windows 5.4.15 如未自动关闭 Obsidian，请手动退出一次完成升级",
-    "包含 5.4.14 的视频高级参考材料与重复提交保护"
+    "全面支持中英双语一键切换（右上角/左上角 中文 | EN 胶囊按钮）",
+    "应用内秒级无感热更新 + 更新器防误关自愈，免重启弹窗直达新功能",
+    "生图升级：原生支持 Gemini/Banana 与 GPT Image 2.5/2.6（含 GIF/SVG 动图）",
+    "视频升级：支持首尾帧、参考音频、数字人唇形同步与 AI 音乐生成",
+    "修复登录注册密码错误精准提示（注：Win 5.4.15 首次若未自动关窗请手动退出一次完成升级）"
   ],
   "components": {
-    "mangosteen-media-core": "5.4.8",
-    "mangosteen-image": "5.4.8",
-    "mangosteen-video": "5.4.14",
+    "mangosteen-media-core": "5.4.17",
+    "mangosteen-image": "5.4.17",
+    "mangosteen-video": "5.4.17",
     "mangosteen-workbench": "5.4.8",
-    "mangosteen-updater": "5.4.16"
+    "mangosteen-updater": "5.4.17"
   }
 }
