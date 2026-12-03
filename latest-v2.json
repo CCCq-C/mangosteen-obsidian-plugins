@@ -1,21 +1,20 @@
 {
   "schemaVersion": 2,
-  "version": "5.4.18",
-  "package": "mangosteen-obsidian-plugins-5.4.18.zip",
-  "sha256": "7ea5a2eff1dbec06b306bb908470b54dc5578abdc3d9e55ed4d7223242065a2a",
+  "version": "5.4.19",
+  "package": "mangosteen-obsidian-plugins-5.4.19.zip",
+  "sha256": "62190fd94e3b8bedbe48422a09f4b00f88769a8b9f1fad59d449bdc28f66afad",
   "claudianVersion": "2.4.0",
   "notes": [
-    "新增声音克隆与语音合成工作台（speech-2.8-hd/turbo 克隆与 TTS，一键合成数字人驱动配音）",
-    "数字人工作台补齐模型与渠道分组选择器（digitalHuman · 数字人）",
-    "精准对齐模型广场真实可用目录，移除未开通的占位音乐模型",
-    "全面支持中英双语切换、应用内秒级无感热更新与防误关自愈",
-    "生图支持 Gemini 原生接口与 GPT Image 2.5/2.6（含 GIF/SVG），登录报错精准高亮提示"
+    "修复 Seedream 系列（5.0-pro / 5.5 / 5.0-lite / 5.0-flash）与 Midjourney 图生图/文生图报错，全面接入官方通用生图接口与专属高分档位",
+    "完善参考图自动上传公网获取临时链接能力（/v1/temporary-files + S3/R2 预签名直传），支持一键上传并复制公网 URL",
+    "修复失败或已退回任务误显示预估扣费的问题，失败任务精准显示 $0.0000 与具体错误原因",
+    "加固插件更新与重启流程，锁定第三方插件总开关开启状态，更新或重启后完整保留全部山竹功能区与第三方插件"
   ],
   "components": {
-    "mangosteen-media-core": "5.4.18",
-    "mangosteen-image": "5.4.17",
+    "mangosteen-media-core": "5.4.19",
+    "mangosteen-image": "5.4.19",
     "mangosteen-video": "5.4.18",
     "mangosteen-workbench": "5.4.8",
-    "mangosteen-updater": "5.4.18"
+    "mangosteen-updater": "5.4.19"
   }
 }
