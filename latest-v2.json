@@ -1,20 +1,20 @@
 {
   "schemaVersion": 2,
-  "version": "5.4.19",
-  "package": "mangosteen-obsidian-plugins-5.4.19.zip",
-  "sha256": "df0bc4035cdadcc53399b7e66ca8745bce42e8223b1dcb3663cd524d8de459e2",
+  "version": "5.4.20",
+  "package": "mangosteen-obsidian-plugins-5.4.20.zip",
+  "sha256": "cf48c331271646895f82a9c3c03092282f824994f5293608b3688b752ea0f3ed",
   "claudianVersion": "2.4.0",
   "notes": [
-    "修复 Seedream 系列（5.0-pro / 5.5 / 5.0-lite / 5.0-flash）与 Midjourney 图生图/文生图报错，全面接入官方通用生图接口与专属高分档位",
-    "完善参考图自动上传公网获取临时链接能力（/v1/temporary-files + S3/R2 预签名直传），支持一键上传并复制公网 URL",
-    "修复失败或已退回任务误显示预估扣费的问题，失败任务精准显示 $0.0000 与具体错误原因",
-    "加固插件更新与重启流程，锁定第三方插件总开关开启状态，更新或重启后完整保留全部山竹功能区与第三方插件"
+    "对齐 24 个视频模型的时长、分辨率和参考素材限制，修正必传图片、首尾帧顺序和素材总数校验。",
+    "点击左侧工具栏的剪贴板图标，一键复制带当前知识库路径的只读检索提示词，可直接发给 WorkBuddy 或豆包。",
+    "Windows 优先在 Obsidian 内更新。文件被占用时保留更新包，等你退出再打开后继续，减少 360 或火绒对后台脚本的误报。",
+    "山竹插件更新设置新增本地 ZIP 安装入口，已有 Claudian 2.4.0 时可以离线安装官方完整更新包。"
   ],
   "components": {
-    "mangosteen-media-core": "5.4.19",
+    "mangosteen-media-core": "5.4.20",
     "mangosteen-image": "5.4.19",
-    "mangosteen-video": "5.4.18",
-    "mangosteen-workbench": "5.4.8",
-    "mangosteen-updater": "5.4.19"
+    "mangosteen-video": "5.4.19",
+    "mangosteen-workbench": "5.4.9",
+    "mangosteen-updater": "5.4.20"
   }
 }
