@@ -1,20 +1,19 @@
 {
   "schemaVersion": 2,
-  "version": "5.4.20",
-  "package": "mangosteen-obsidian-plugins-5.4.20.zip",
-  "sha256": "cf48c331271646895f82a9c3c03092282f824994f5293608b3688b752ea0f3ed",
+  "version": "5.4.21",
+  "package": "mangosteen-obsidian-plugins-5.4.21.zip",
+  "sha256": "672aa61f5b165a87e13535ced3e8815ecc544d17c977dd609989763842990b4e",
   "claudianVersion": "2.4.0",
   "notes": [
-    "对齐 24 个视频模型的时长、分辨率和参考素材限制，修正必传图片、首尾帧顺序和素材总数校验。",
-    "点击左侧工具栏的剪贴板图标，一键复制带当前知识库路径的只读检索提示词，可直接发给 WorkBuddy 或豆包。",
-    "Windows 优先在 Obsidian 内更新。文件被占用时保留更新包，等你退出再打开后继续，减少 360 或火绒对后台脚本的误报。",
-    "山竹插件更新设置新增本地 ZIP 安装入口，已有 Claudian 2.4.0 时可以离线安装官方完整更新包。"
+    "Windows 更新遇到文件占用时会自动重试，减少中文路径下复制文件失败的问题。",
+    "山竹加载前会先停用冲突的旧版 Claudian。设置文件损坏时，先备份再修复。",
+    "Obsidian 版本过低时会提示升级，诊断文件也会记录更具体的出错位置。"
   ],
   "components": {
-    "mangosteen-media-core": "5.4.20",
+    "mangosteen-media-core": "5.4.21",
     "mangosteen-image": "5.4.19",
     "mangosteen-video": "5.4.19",
     "mangosteen-workbench": "5.4.9",
-    "mangosteen-updater": "5.4.20"
+    "mangosteen-updater": "5.4.21"
   }
 }
