@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "version": "5.4.19",
   "package": "mangosteen-obsidian-plugins-5.4.19.zip",
-  "sha256": "62190fd94e3b8bedbe48422a09f4b00f88769a8b9f1fad59d449bdc28f66afad",
+  "sha256": "ce533fc362a3bd2bc8dfc3112db9de8b91b9214d3a2c7668ab36fd96f0f873d0",
   "claudianVersion": "2.4.0",
   "notes": [
     "修复 Seedream 系列（5.0-pro / 5.5 / 5.0-lite / 5.0-flash）与 Midjourney 图生图/文生图报错，全面接入官方通用生图接口与专属高分档位",
