@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "version": "5.4.21",
-  "package": "mangosteen-obsidian-plugins-5.4.21.zip",
-  "sha256": "672aa61f5b165a87e13535ced3e8815ecc544d17c977dd609989763842990b4e",
+  "version": "5.4.22",
+  "package": "mangosteen-obsidian-plugins-5.4.22.zip",
+  "sha256": "218ce12f7c861bccbe77b73f23e3ee04573bcfcfc4ff1721c07f85189de5f053",
   "claudianVersion": "2.4.0",
   "notes": [
-    "Windows 更新遇到文件占用时会自动重试，减少中文路径下复制文件失败的问题。",
-    "山竹加载前会先停用冲突的旧版 Claudian。设置文件损坏时，先备份再修复。",
-    "Obsidian 版本过低时会提示升级，诊断文件也会记录更具体的出错位置。"
+    "图生图最多添加 5 张参考图，可按图1、图2等编号描述，支持追加结果图、逐张移除、清空和复制临时公网链接。",
+    "多张参考图按顺序上传。上传失败会标明图片序号，重试时复用同一账号下仍有效的链接，保留提示词。",
+    "Seedream 等模型的费用可能随参考图数量增加。"
   ],
   "components": {
     "mangosteen-media-core": "5.4.21",
-    "mangosteen-image": "5.4.19",
+    "mangosteen-image": "5.4.22",
     "mangosteen-video": "5.4.19",
     "mangosteen-workbench": "5.4.9",
     "mangosteen-updater": "5.4.21"
