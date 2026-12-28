@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "version": "5.4.27",
-  "package": "mangosteen-obsidian-plugins-5.4.27.zip",
-  "sha256": "34a48aaeece6728b1dc3ae91048539c143cf5550623e7128fd7e783c88a0ebc9",
+  "version": "5.4.28",
+  "package": "mangosteen-obsidian-plugins-5.4.28.zip",
+  "sha256": "6caf14b048b8c81a65ef4c596d0a6fd640719d7175f3acd9d4d9421bf9928eed",
   "claudianVersion": "2.5.1",
   "components": {
-    "mangosteen-media-core": "5.4.27",
-    "mangosteen-image": "5.4.22",
+    "mangosteen-media-core": "5.4.28",
+    "mangosteen-image": "5.4.28",
     "mangosteen-video": "5.4.24",
-    "mangosteen-workbench": "5.4.9",
-    "mangosteen-updater": "5.4.27"
+    "mangosteen-workbench": "5.4.28",
+    "mangosteen-updater": "5.4.28"
   },
   "docParser": {
     "schemaVersion": 1,
@@ -19,8 +19,10 @@
     "sha256": "db7e1a1422b7ea644ca6ebbb62feaf5aafca70fd7e4b0a1e19f64e3d1bec30d9"
   },
   "notes": [
-    "更新后可在 Agent 选择「免登录 · OpenCode」。需要更多免费用量时，可以登录 FreeAI。",
-    "首次准备会在后台下载约 109–126 MB，每台电脑只需一次。中断后自动继续，已装好会跳过。",
-    "已有模型和对话会保留。免费模型由第三方提供，用量由平台决定，请勿发送敏感内容。"
+    "首次使用「免登录 · OpenCode」会联网下载约 109–126 MiB，中断后自动续传。已有模型和对话会保留。",
+    "可登录 FreeAI 获取更多用量。免费模型由第三方提供，用量由平台决定，请勿发送敏感内容。",
+    "修复工作台返回首页入口。Windows 安装包检测到已装 Obsidian 时跳过重复安装。",
+    "登录时输错邮箱、账号或密码，不再误报「已封禁」。",
+    "修复 Windows 安全软件扫描文件时可能中断文档解析安装的问题。遇到文件占用会自动重试。"
   ]
 }
