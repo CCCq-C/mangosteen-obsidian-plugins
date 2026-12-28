@@ -55,7 +55,7 @@ function write(file, data) {
   fs.writeFileSync(file, data);
 }
 
-function fixture() {
+function fixture(agentVersion = "2.4.0") {
   const vaultPath = join(fs.mkdtempSync(join(temp, "case-")), "黑曜石", "MyVault");
   const plugins = join(vaultPath, ".obsidian", "plugins");
   const enabled = join(vaultPath, ".obsidian", "community-plugins.json");
@@ -63,7 +63,7 @@ function fixture() {
   const backup = join(vaultPath, ".mangosteen-updater", "backup");
   const staging = join(vaultPath, ".mangosteen-updater", "staging");
   for (const id of [...core.TARGET_PLUGIN_IDS, ...conflicts, "other"]) {
-    const manifest = id === claudian ? { id, version: "2.4.0", minAppVersion: "1.13.0" } : { id, version: "1.0.0" };
+    const manifest = id === claudian ? { id, version: agentVersion, minAppVersion: "1.13.0" } : { id, version: "1.0.0" };
     write(join(plugins, id, "manifest.json"), JSON.stringify(manifest));
     write(join(plugins, id, "main.js"), "old-" + id);
     write(join(plugins, id, "data.json"), JSON.stringify({ id }));
@@ -418,7 +418,7 @@ test("diagnostics preserve native errors and six stack lines, add a Windows hint
 });
 
 test("online preparation verifies the suite and reuses local Claudian without a second download", async () => {
-  const f = fixture();
+  const f = fixture(suite.claudianVersion);
   const feeds = { suite: "https://example.invalid/suite/latest.json", claudian: "https://example.invalid/claudian/latest.json" };
   const requests = [];
   const api = core.createUpdaterCore({ feeds, request: async ({ url }) => {
@@ -432,7 +432,7 @@ test("online preparation verifies the suite and reuses local Claudian without a 
     if (route === "/suite/" + suite.package) return { arrayBuffer: archive };
     throw new Error("Unexpected download");
   } });
-  const prepared = await api.prepare({ vaultPath: f.vaultPath, currentVersion: "5.4.20", currentClaudianVersion: "2.4.0" });
+  const prepared = await api.prepare({ vaultPath: f.vaultPath, currentVersion: "5.4.20", currentClaudianVersion: suite.claudianVersion });
   assert.equal(prepared.reusedLocalClaudian, true);
   assert.equal(requests.length, 3);
   assert.ok(!prepared.changedComponents.includes(claudian));
