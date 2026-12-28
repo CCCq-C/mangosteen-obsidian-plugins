@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "protocolVersion": 1,
+  "purpose": "release",
+  "components": [
+    {
+      "component": "engine",
+      "platform": "darwin",
+      "arch": "universal2",
+      "minOs": "13.4",
+      "version": "0.1.1",
+      "files": [
+        {
+          "path": "bin/mangosteen-doc-engine",
+          "role": "engine",
+          "bytes": 7012800,
+          "sha256": "49adec895e2516dfec32eb1daa68301f066ffc89fe77863c84b2d03dcd4d3174"
+        },
+        {
+          "path": "bin/LICENSE.txt",
+          "role": "license",
+          "bytes": 372,
+          "sha256": "27bc726786a7751383514cea485685db7b9f99b8b1faa57f73b5a797f360fbb6"
+        },
+        {
+          "path": "bin/NOTICE.txt",
+          "role": "notice",
+          "bytes": 835519,
+          "sha256": "0d18c3b62d7c5ea2ba5b0c61b19a531b6a915f90ffc401eec65b2974c8a59663"
+        }
+      ],
+      "license": {
+        "spdx": "LicenseRef-Mangosteen-Proprietary",
+        "summary": "Mangosteen document engine",
+        "notice": "Retain bin/LICENSE.txt and bin/NOTICE.txt."
+      }
+    },
+    {
+      "component": "models",
+      "version": "PP-OCRv5_mobile",
+      "platform": "any",
+      "arch": "any",
+      "minOs": "13.4",
+      "modelPair": {
+        "detRevision": "e6f4fa85f00e168c862bc462aebca69eef9b3d3d",
+        "recRevision": "ed152b8b495f84de93cda5709d768548a9127622",
+        "classes": 18385,
+        "dictionary": "PP-OCRv5_mobile_rec_onnx/inference.yml"
+      },
+      "license": {
+        "spdx": "Apache-2.0",
+        "summary": "Unmodified PaddlePaddle ONNX models and configuration",
+        "notice": "Retain models/LICENSE.txt and models/NOTICE.txt."
+      },
+      "files": [
+        {
+          "path": "PP-OCRv5_mobile_det_onnx/inference.onnx",
+          "role": "det",
+          "bytes": 4826518,
+          "sha256": "a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d"
+        },
+        {
+          "path": "PP-OCRv5_mobile_det_onnx/inference.yml",
+          "role": "detConfig",
+          "bytes": 903,
+          "sha256": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699"
+        },
+        {
+          "path": "PP-OCRv5_mobile_rec_onnx/inference.onnx",
+          "role": "rec",
+          "bytes": 16534782,
+          "sha256": "da72dc72ca4dc220df0dfde68c1dedc31c58d3e76a25871122e5056227d50092"
+        },
+        {
+          "path": "PP-OCRv5_mobile_rec_onnx/inference.yml",
+          "role": "recConfig",
+          "bytes": 148345,
+          "sha256": "5dfeb2777f6d0db8177d8128a8acfcf6e6276dc4ac73ea3bf0dc06d6a5e85d8e"
+        },
+        {
+          "path": "models/LICENSE.txt",
+          "role": "license",
+          "bytes": 10174,
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "models/NOTICE.txt",
+          "role": "notice",
+          "bytes": 477,
+          "sha256": "a82935ab0b84984b7648b67c09e7a4e55908af48e8614e3ceb8d12e8497d9c4b"
+        }
+      ]
+    },
+    {
+      "component": "ort",
+      "version": "1.23.2",
+      "platform": "darwin",
+      "arch": "universal2",
+      "minOs": "13.4",
+      "files": [
+        {
+          "path": "ort-osx-universal2-1.23.2/libonnxruntime.1.23.2.dylib",
+          "role": "runtime",
+          "bytes": 74871440,
+          "sha256": "2e33c254d60eb81dbf3417a9f27d843cef8cd34344dbdd483e7bcd7d185ec909"
+        },
+        {
+          "path": "ort-osx-universal2-1.23.2/LICENSE",
+          "role": "license",
+          "bytes": 1073,
+          "sha256": "2f07c72751aed99790b8a4869cf2311df85a860b22ded05fa22803587a48922c"
+        },
+        {
+          "path": "ort-osx-universal2-1.23.2/ThirdPartyNotices.txt",
+          "role": "notice",
+          "bytes": 326866,
+          "sha256": "e9e90971a8e75a9a8ac0c6412e29c1202d079998389915aa485f46c816c3b4cc"
+        }
+      ],
+      "license": {
+        "spdx": "MIT",
+        "summary": "Microsoft ONNX Runtime CPU",
+        "notice": "Retain upstream LICENSE and ThirdPartyNotices.txt unmodified."
+      },
+      "archive": {
+        "url": "https://github.com/microsoft/onnxruntime/releases/download/v1.23.2/onnxruntime-osx-universal2-1.23.2.tgz",
+        "bytes": 42818339,
+        "sha256": "49ae8e3a66ccb18d98ad3fe7f5906b6d7887df8a5edd40f49eb2b14e20885809"
+      }
+    }
+  ]
+}

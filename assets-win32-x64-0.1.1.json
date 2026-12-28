@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 1,
+  "protocolVersion": 1,
+  "purpose": "release",
+  "components": [
+    {
+      "component": "engine",
+      "platform": "win32",
+      "arch": "x64",
+      "minOs": "10.0",
+      "version": "0.1.1",
+      "files": [
+        {
+          "path": "bin/mangosteen-doc-engine.exe",
+          "role": "engine",
+          "bytes": 3092992,
+          "sha256": "7e7bc553c8fcc45f5ad648b601290e97f17a279610613408547d106deb5eaaeb"
+        },
+        {
+          "path": "bin/LICENSE.txt",
+          "role": "license",
+          "bytes": 372,
+          "sha256": "27bc726786a7751383514cea485685db7b9f99b8b1faa57f73b5a797f360fbb6"
+        },
+        {
+          "path": "bin/NOTICE.txt",
+          "role": "notice",
+          "bytes": 861247,
+          "sha256": "3e97b17b22ffd7606dcccf05e04a3f41d16b3d78f556a48e551692e3629824e0"
+        }
+      ],
+      "license": {
+        "spdx": "LicenseRef-Mangosteen-Proprietary",
+        "summary": "Mangosteen document engine",
+        "notice": "Retain bin/LICENSE.txt and bin/NOTICE.txt."
+      }
+    },
+    {
+      "component": "models",
+      "version": "PP-OCRv5_mobile",
+      "platform": "any",
+      "arch": "any",
+      "minOs": "10.0",
+      "modelPair": {
+        "detRevision": "e6f4fa85f00e168c862bc462aebca69eef9b3d3d",
+        "recRevision": "ed152b8b495f84de93cda5709d768548a9127622",
+        "classes": 18385,
+        "dictionary": "PP-OCRv5_mobile_rec_onnx/inference.yml"
+      },
+      "license": {
+        "spdx": "Apache-2.0",
+        "summary": "Unmodified PaddlePaddle ONNX models and configuration",
+        "notice": "Retain models/LICENSE.txt and models/NOTICE.txt."
+      },
+      "files": [
+        {
+          "path": "PP-OCRv5_mobile_det_onnx/inference.onnx",
+          "role": "det",
+          "bytes": 4826518,
+          "sha256": "a431985659dc921974177a95adcfbb90fd9e51989a5e04d70d0b75f597b6e61d"
+        },
+        {
+          "path": "PP-OCRv5_mobile_det_onnx/inference.yml",
+          "role": "detConfig",
+          "bytes": 903,
+          "sha256": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699"
+        },
+        {
+          "path": "PP-OCRv5_mobile_rec_onnx/inference.onnx",
+          "role": "rec",
+          "bytes": 16534782,
+          "sha256": "da72dc72ca4dc220df0dfde68c1dedc31c58d3e76a25871122e5056227d50092"
+        },
+        {
+          "path": "PP-OCRv5_mobile_rec_onnx/inference.yml",
+          "role": "recConfig",
+          "bytes": 148345,
+          "sha256": "5dfeb2777f6d0db8177d8128a8acfcf6e6276dc4ac73ea3bf0dc06d6a5e85d8e"
+        },
+        {
+          "path": "models/LICENSE.txt",
+          "role": "license",
+          "bytes": 10174,
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "models/NOTICE.txt",
+          "role": "notice",
+          "bytes": 477,
+          "sha256": "a82935ab0b84984b7648b67c09e7a4e55908af48e8614e3ceb8d12e8497d9c4b"
+        }
+      ]
+    },
+    {
+      "component": "ort",
+      "version": "1.23.2",
+      "platform": "win32",
+      "arch": "x64",
+      "minOs": "10.0",
+      "files": [
+        {
+          "path": "ort-win-x64-1.23.2/onnxruntime.dll",
+          "role": "runtime",
+          "bytes": 14186016,
+          "sha256": "dec964ab1ee36cc9b0ae247d13b376627992fc57dec0454354017ab8fd84f1ea"
+        },
+        {
+          "path": "ort-win-x64-1.23.2/onnxruntime_providers_shared.dll",
+          "role": "provider",
+          "bytes": 22088,
+          "sha256": "a2b3a50956aa75a9879c8472bc7df4f7a8072bcd2db19a1b7d988e7688f293ef"
+        },
+        {
+          "path": "ort-win-x64-1.23.2/LICENSE",
+          "role": "license",
+          "bytes": 1094,
+          "sha256": "c250d6278f0b47a6439fb7592b08b58a55eb9f535aa49a1db63211c3f982b674"
+        },
+        {
+          "path": "ort-win-x64-1.23.2/ThirdPartyNotices.txt",
+          "role": "notice",
+          "bytes": 333022,
+          "sha256": "e00f828e0a33de591a355ae6606d2625f5758da7d2c844db7821c9dd3e3647b6"
+        }
+      ],
+      "license": {
+        "spdx": "MIT",
+        "summary": "Microsoft ONNX Runtime CPU",
+        "notice": "Retain upstream LICENSE and ThirdPartyNotices.txt unmodified."
+      },
+      "archive": {
+        "url": "https://github.com/microsoft/onnxruntime/releases/download/v1.23.2/onnxruntime-win-x64-1.23.2.zip",
+        "bytes": 78127794,
+        "sha256": "0b38df9af21834e41e73d602d90db5cb06dbd1ca618948b8f1d66d607ac9f3cd"
+      }
+    }
+  ]
+}
