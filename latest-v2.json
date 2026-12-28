@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "version": "5.4.26",
-  "package": "mangosteen-obsidian-plugins-5.4.26.zip",
-  "sha256": "883d52e8f9cfef31d5c30931452996b2839dca825bdcaecfc55b8b04598a816c",
+  "version": "5.4.27",
+  "package": "mangosteen-obsidian-plugins-5.4.27.zip",
+  "sha256": "34a48aaeece6728b1dc3ae91048539c143cf5550623e7128fd7e783c88a0ebc9",
   "claudianVersion": "2.5.1",
   "components": {
-    "mangosteen-media-core": "5.4.26",
+    "mangosteen-media-core": "5.4.27",
     "mangosteen-image": "5.4.22",
     "mangosteen-video": "5.4.24",
     "mangosteen-workbench": "5.4.9",
-    "mangosteen-updater": "5.4.26"
+    "mangosteen-updater": "5.4.27"
   },
   "docParser": {
     "schemaVersion": 1,
@@ -19,8 +19,8 @@
     "sha256": "db7e1a1422b7ea644ca6ebbb62feaf5aafca70fd7e4b0a1e19f64e3d1bec30d9"
   },
   "notes": [
-    "更新中断后，可在「山竹插件更新」里点「继续更新」。",
-    "建议先完成手头的任务。更新会保留笔记、账号和设置。",
-    "首次安装文档识别会在后台下载约 25 MB（Windows x64）或 42 MB（Mac）。识别在本机完成。"
+    "更新后可在 Agent 选择「免登录 · OpenCode」。需要更多免费用量时，可以登录 FreeAI。",
+    "首次准备会在后台下载约 109–126 MB，每台电脑只需一次。中断后自动继续，已装好会跳过。",
+    "已有模型和对话会保留。免费模型由第三方提供，用量由平台决定，请勿发送敏感内容。"
   ]
 }
