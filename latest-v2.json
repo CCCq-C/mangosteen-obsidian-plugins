@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "version": "5.4.28",
-  "package": "mangosteen-obsidian-plugins-5.4.28.zip",
-  "sha256": "6caf14b048b8c81a65ef4c596d0a6fd640719d7175f3acd9d4d9421bf9928eed",
+  "version": "5.4.29",
+  "package": "mangosteen-obsidian-plugins-5.4.29.zip",
+  "sha256": "640757eac812b0fe284fa5ef30000bfc4802c30e808b6f79afa2a062bceee0fa",
   "claudianVersion": "2.5.1",
   "components": {
-    "mangosteen-media-core": "5.4.28",
-    "mangosteen-image": "5.4.28",
+    "mangosteen-media-core": "5.4.29",
+    "mangosteen-image": "5.4.29",
     "mangosteen-video": "5.4.24",
-    "mangosteen-workbench": "5.4.28",
-    "mangosteen-updater": "5.4.28"
+    "mangosteen-workbench": "5.4.29",
+    "mangosteen-updater": "5.4.29"
   },
   "docParser": {
     "schemaVersion": 1,
@@ -19,10 +19,8 @@
     "sha256": "db7e1a1422b7ea644ca6ebbb62feaf5aafca70fd7e4b0a1e19f64e3d1bec30d9"
   },
   "notes": [
+    "修复免登录 OpenCode 与已连接的 FreeAI 之间切换后，历史对话无法打开、模型显示不可用的问题。已有对话保留在原数据库。",
     "首次使用「免登录 · OpenCode」会联网下载约 109–126 MiB，中断后自动续传。已有模型和对话会保留。",
-    "可登录 FreeAI 获取更多用量。免费模型由第三方提供，用量由平台决定，请勿发送敏感内容。",
-    "修复工作台返回首页入口。Windows 安装包检测到已装 Obsidian 时跳过重复安装。",
-    "登录时输错邮箱、账号或密码，不再误报「已封禁」。",
-    "修复 Windows 安全软件扫描文件时可能中断文档解析安装的问题。遇到文件占用会自动重试。"
+    "可登录 FreeAI 获取更多用量。免费模型由第三方提供，用量由平台决定，请勿发送敏感内容。"
   ]
 }
