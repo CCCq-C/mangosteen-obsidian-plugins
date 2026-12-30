@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "version": "5.4.31",
-  "package": "mangosteen-obsidian-plugins-5.4.31.zip",
-  "sha256": "7d8e0a12c6efc7f23c5a93686f5c5428b9a38e31255d625c7b636ba845a0b7a8",
+  "version": "5.4.32",
+  "package": "mangosteen-obsidian-plugins-5.4.32.zip",
+  "sha256": "ba528c7d8745d28031264c69a545b1cc4efb5a10b8eefa118a746fbf8a916e95",
   "claudianVersion": "2.5.2",
   "components": {
-    "mangosteen-media-core": "5.4.31",
-    "mangosteen-image": "5.4.31",
+    "mangosteen-media-core": "5.4.32",
+    "mangosteen-image": "5.4.32",
     "mangosteen-video": "5.4.24",
-    "mangosteen-workbench": "5.4.31",
-    "mangosteen-updater": "5.4.31"
+    "mangosteen-workbench": "5.4.32",
+    "mangosteen-updater": "5.4.32"
   },
   "docParser": {
     "schemaVersion": 1,
@@ -19,9 +19,9 @@
     "sha256": "db7e1a1422b7ea644ca6ebbb62feaf5aafca70fd7e4b0a1e19f64e3d1bec30d9"
   },
   "notes": [
-    "移除主对话附件合计 6000 字限制。Word、表格、演示文稿、文本和可提取文字的 PDF 可发送长文。仍受文件大小和模型上下文限制。",
-    "长文将按实际内容消耗 Token，附件正文会发给模型服务商。请勿发送敏感资料。",
-    "优化消息、会话列表、标签、用量栏和输入框。添加附件请点输入框内的回形针。",
+    "修复 FreeAI 今日条数和 Token 用量栏周期性闪动、对话标签上下跳动的问题。",
+    "新版山竹账号中心把账号和余额放在一起，集中管理免费与付费模型，支持浅色、深色和窄窗口。",
+    "对话面板保持 2.5.2，已安装此版本无需重复下载。附件正文会发送给模型服务商，仍受模型上下文限制。",
     "免费 AI 的 YOLO 可免确认读写知识库外文件并执行 Shell 命令。仅在信任任务和附件来源时使用，需要逐次确认请选 Ask。",
     "首次使用免费模型需要额外下载 OpenCode。已安装的运行程序、模型配置和历史对话会保留。"
   ]
