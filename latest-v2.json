@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "version": "5.4.30",
-  "package": "mangosteen-obsidian-plugins-5.4.30.zip",
-  "sha256": "0de4bc92fca1813f6bf5d794636cbaae163bae2144344f4619625d385d00100b",
-  "claudianVersion": "2.5.1",
+  "version": "5.4.31",
+  "package": "mangosteen-obsidian-plugins-5.4.31.zip",
+  "sha256": "7d8e0a12c6efc7f23c5a93686f5c5428b9a38e31255d625c7b636ba845a0b7a8",
+  "claudianVersion": "2.5.2",
   "components": {
-    "mangosteen-media-core": "5.4.30",
-    "mangosteen-image": "5.4.30",
+    "mangosteen-media-core": "5.4.31",
+    "mangosteen-image": "5.4.31",
     "mangosteen-video": "5.4.24",
-    "mangosteen-workbench": "5.4.30",
-    "mangosteen-updater": "5.4.30"
+    "mangosteen-workbench": "5.4.31",
+    "mangosteen-updater": "5.4.31"
   },
   "docParser": {
     "schemaVersion": 1,
@@ -19,10 +19,10 @@
     "sha256": "db7e1a1422b7ea644ca6ebbb62feaf5aafca70fd7e4b0a1e19f64e3d1bec30d9"
   },
   "notes": [
-    "免费 AI 的 YOLO 模式可直接读写知识库外的文件并执行 Shell 命令。仅在信任任务和附件来源时使用。需要逐次确认时，请切换到 Ask。",
-    "修复部分空配置和旧版配置误报为独立 OpenCode 的问题。真正自定义的环境仍会保留。",
-    "免费 AI 支持从聊天附件提取 Word、Excel、PPT 等文档正文，每轮合计最多 6000 字。内容会发给模型服务方，请勿发送敏感资料。",
-    "首次使用「免登录 · OpenCode」会联网下载约 109–126 MiB，中断后自动续传。已有模型和对话会保留。",
-    "可登录 FreeAI 获取更多用量。免费模型由第三方提供，用量由平台决定。"
+    "移除主对话附件合计 6000 字限制。Word、表格、演示文稿、文本和可提取文字的 PDF 可发送长文。仍受文件大小和模型上下文限制。",
+    "长文将按实际内容消耗 Token，附件正文会发给模型服务商。请勿发送敏感资料。",
+    "优化消息、会话列表、标签、用量栏和输入框。添加附件请点输入框内的回形针。",
+    "免费 AI 的 YOLO 可免确认读写知识库外文件并执行 Shell 命令。仅在信任任务和附件来源时使用，需要逐次确认请选 Ask。",
+    "首次使用免费模型需要额外下载 OpenCode。已安装的运行程序、模型配置和历史对话会保留。"
   ]
 }
